@@ -1,0 +1,5 @@
+{
+  "name": "LTI System Studio",
+  "description": "Interactive time-domain analysis simulator for 1st-, 2nd-, and 3rd-order Linear Time-Invariant (LTI) systems with synchronized s-plane pole manipulation and RK4 state-space simulation.",
+  "requestFramePermissions": []
+}
